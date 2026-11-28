@@ -66,7 +66,6 @@ CREATE TABLE IF NOT EXISTS medicamentos_hu5 (
     `pactivo_LISINOPRIL DIHIDRATO` BOOLEAN NULL,
     `pactivo_LOSARTAN POTASICO` BOOLEAN NULL,
     `pactivo_MANIDIPINO DIHIDROCLORURO` BOOLEAN NULL,
-    `pactivo_NIFEDIPINO` BOOLEAN NULL,
     `pactivo_PERINDOPRIL ERBUMINA` BOOLEAN NULL,
     `pactivo_INDAPAMIDA` BOOLEAN NULL,
     `pactivo_LISINOPRIL` BOOLEAN NULL,
@@ -83,7 +82,6 @@ CREATE TABLE IF NOT EXISTS medicamentos_hu5 (
     `labtitular_Laboratorios Cinfa S.A.` BOOLEAN NULL,
     `labtitular_Laboratorios Normon S.A.` BOOLEAN NULL,
     `labtitular_Menarini International Operations Luxembourg S.A.` BOOLEAN NULL,
-    `labtitular_Novartis Farmaceutica S.A.` BOOLEAN NULL,
     `labtitular_Sandoz Farmaceutica S.A.` BOOLEAN NULL,
     `labtitular_Tecnimede España Industria Farmaceutica S.A.` BOOLEAN NULL,
     `labtitular_infrequent_sklearn` BOOLEAN NULL,
@@ -152,7 +150,6 @@ INSERT INTO medicamentos_hu5
     `pactivo_LISINOPRIL DIHIDRATO`,
     `pactivo_LOSARTAN POTASICO`,
     `pactivo_MANIDIPINO DIHIDROCLORURO`,
-    `pactivo_NIFEDIPINO`,
     `pactivo_PERINDOPRIL ERBUMINA`,
     `pactivo_INDAPAMIDA`,
     `pactivo_LISINOPRIL`,
@@ -169,7 +166,6 @@ INSERT INTO medicamentos_hu5
     `labtitular_Laboratorios Cinfa S.A.`,
     `labtitular_Laboratorios Normon S.A.`,
     `labtitular_Menarini International Operations Luxembourg S.A.`,
-    `labtitular_Novartis Farmaceutica S.A.`,
     `labtitular_Sandoz Farmaceutica S.A.`,
     `labtitular_Tecnimede España Industria Farmaceutica S.A.`,
     `labtitular_infrequent_sklearn`,
@@ -181,7 +177,7 @@ INSERT INTO medicamentos_hu5
     `url_foto_materiales`,
     `nombre_medicamento`
     )
-VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
 """
 
 
