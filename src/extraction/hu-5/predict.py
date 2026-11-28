@@ -78,12 +78,12 @@ def infer_and_add_cluster_column(file_path: str="data/raw/medicamentosHU4.csv"):
 
     nombres_clusters = {
         0: "Fármacos de riesgo alto",
-        1: "Fármacos de alta complejidad química",
-        2: "Fármacos básicos y seguros",
-        3: "Fármacos muy económicos",
-        4: "Fármacos caros de riesgo muy alto",
-        5: "Fármacos premium de dosis extrema"
-    }
+        1: "Fármacos caros de riesgo muy alto",
+        2: "Fármacos muy económicos",
+        3: "Fármacos premium de dosis extrema",
+        4: "Fármacos básicos y seguros",
+        5: "Fármacos de alta complejidad química"
+}
 
     # Traducir las etiquetas numéricas a nombres descriptivos.
     df["cluster"] = df["n_cluster"].map(nombres_clusters)

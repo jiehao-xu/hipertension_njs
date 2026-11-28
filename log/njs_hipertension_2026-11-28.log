@@ -1,0 +1,12 @@
+2026-11-28 23:55:00,861 - INFO - [*] Iniciando ejecución de: src/extraction/hu-1/rest_api.py
+2026-11-28 23:55:49,196 - INFO - [+] Éxito al ejecutar src/extraction/hu-1/rest_api.py
+2026-11-28 23:55:49,196 - INFO - [*] Iniciando ejecución de: src/extraction/hu-2/scrapping.py
+2026-11-28 23:58:12,855 - INFO - [+] Éxito al ejecutar src/extraction/hu-2/scrapping.py
+2026-11-28 23:58:12,855 - INFO - [*] Iniciando ejecución de: src/extraction/hu-3/csv_extractor.py
+2026-11-28 23:59:18,702 - INFO - [+] Éxito al ejecutar src/extraction/hu-3/csv_extractor.py
+2026-11-28 23:59:18,702 - INFO - [*] Iniciando ejecución de: src/extraction/hu-4/clean.py
+2026-11-28 23:59:28,129 - INFO - [+] Éxito al ejecutar src/extraction/hu-4/clean.py
+2026-11-28 23:59:28,129 - INFO - [*] Iniciando ejecución de: src/extraction/hu-5/predict.py
+2026-11-28 23:59:35,788 - INFO - [+] Éxito al ejecutar src/extraction/hu-5/predict.py
+2026-11-28 23:59:35,788 - INFO - [*] Iniciando ejecución de: src/extraction/hu-6/sql.py
+2026-11-28 23:59:37,771 - INFO - [+] Éxito al ejecutar src/extraction/hu-6/sql.py
