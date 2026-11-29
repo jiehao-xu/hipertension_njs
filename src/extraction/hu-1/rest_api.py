@@ -5,6 +5,19 @@ import openpyxl
 from pathlib import Path
 import numpy as np
 
+# URLs fijas solo para los 8 medicamentos sin foto del envase en CIMA.
+# Acediur: foto real. Los otros 7: imagen con nombre, dosis y aviso de sustitución.
+FOTOS_ALTERNATIVAS = {
+    ("59288", "663361"): "https://es.alfasigma.com/wp-content/uploads/2022/03/Acediur-30-cpr.jpg",
+    ("60597", "693734"): "https://placehold.co/600x400/png?text=ACETENSIL+PLUS%5Cn20+mg+%2F+12%2C5+mg%5CnFoto+no+disponible",
+    ("65104", "934570"): "https://placehold.co/600x400/png?text=ACOVIL%5Cn10+mg%5CnFoto+no+disponible",
+    ("59564", "772681"): "https://placehold.co/600x400/png?text=ACOVIL%5Cn2%2C5+mg%5CnFoto+no+disponible",
+    ("59562", "772665"): "https://placehold.co/600x400/png?text=ACOVIL%5Cn5+mg%5CnFoto+no+disponible",
+    ("65463", "999739"): "https://placehold.co/600x400/png?text=AMLODIPINO+ARISTO%5Cn10+mg%5CnFoto+no+disponible",
+    ("65462", "999738"): "https://placehold.co/600x400/png?text=AMLODIPINO+ARISTO%5Cn5+mg%5CnFoto+no+disponible",
+    ("81645", "714330"): "https://placehold.co/600x400/png?text=AMLODIPINO+AUROVITAS%5Cn10+mg%5CnFoto+no+disponible",
+}
+
 # --- Obtención de lista medicamentos ---
 
 # url a la que queremos acceder
@@ -64,14 +77,16 @@ for nregistro in nregistros:
             url_html_ficha = doc.get("urlHtml")
             break
 
-    # Foto de materiales
+    # Foto de materiales de CIMA; URL fija solo si falta.
     url_foto_materiales = None
-
-    for foto in medicamento.get("fotos", []):
-        if "material" in foto.get("tipo", "").lower():
-            url_foto_materiales = foto.get("url")
+    for foto in medicamento.get("fotos") or []:
+        if "material" in (foto.get("tipo") or "").lower() and foto.get("url"):
+            url_foto_materiales = foto["url"]
             break
-    
+
+    if not url_foto_materiales:
+        url_foto_materiales = FOTOS_ALTERNATIVAS.get((str(nregistro), str(cn)))
+
     datos = {
         "nregistro": medicamento.get("nregistro"),
         "nombre": medicamento.get("nombre"),
